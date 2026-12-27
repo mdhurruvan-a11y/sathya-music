@@ -1,5 +1,5 @@
 // Supabase project URL மற்றும் anon/public key இங்கே அமைக்க வேண்டும்.
-const SUPABASE_URL = "https://yzxphrzhhslujeyugev.supabase.co";
+const SUPABASE_URL = "https://yzxphrzhhkslujeyugev.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_YUeZW7AODdoiXcf-yQ53pA_Xza4oTU_";
 const ready = SUPABASE_URL.startsWith("https://") && !SUPABASE_ANON_KEY.startsWith("PASTE_");
 const db = ready ? window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY) : null;
